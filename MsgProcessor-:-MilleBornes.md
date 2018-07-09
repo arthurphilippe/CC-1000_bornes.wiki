@@ -4,7 +4,7 @@ Le serveur doit formater les informations envoyées à chaque joueur. Parmi les 
 - La liste des joueurs connectés `lsplayers [id1] [id2] [id3] ...`
 - Les informations concernant un joueur avec `playerstate [id] [dist] [carte incident] [booléen limité ?] [booléen as du volant] [booléen citerne] [booléen increvable] [booléen prioritaire]`
 - Avant de jouer, le joueur reçoit le contenu de sa main `lscards [carte pos 1] [carte pos 2] ... [carte pos n]`
-- Au moment ou un joueur est prié de joueur, il reçoit le prompt suivant `your_turn`
+- Au moment ou un joueur est prié de jouer, il reçoit le prompt suivant `your_turn`
 - A la fin de la partie, quel joueur à gagné `winner [id gagant]`
 - A la fin de la partie, au cas où il ne reste qu'un joueur connecté, il reçoit `forfeit`
 
